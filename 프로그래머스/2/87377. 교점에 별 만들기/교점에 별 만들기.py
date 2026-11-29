@@ -29,12 +29,12 @@ def solution(line):
     
     # 그림 그리기
     for y in range(max_y, min_y - 1, -1):
-        row = ""
+        row = ''
         for x in range(min_x, max_x + 1):
             if (x, y) in points:
-                row += "*"
+                row += '*'
             else:
-                row += "."
+                row += '.'
         result.append(row)
                     
     return result

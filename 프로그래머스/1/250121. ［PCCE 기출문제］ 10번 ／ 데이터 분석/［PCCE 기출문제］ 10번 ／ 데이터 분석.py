@@ -1,5 +1,5 @@
 def solution(data, ext, val_ext, sort_by):
-    answer = []
+    result = []
     # 컬럼 정보
     col_info = {
                 "code" : 0,
@@ -11,8 +11,8 @@ def solution(data, ext, val_ext, sort_by):
     # ext 값이 val_ext보다 작은 데이터만 추출 및 적재
     for i in data:
         if i[col_info[ext]] < val_ext:
-            answer.append(i)
+            result.append(i)
                      
     # sort_by 컬럼 기준으로 오름차순 정렬
-    answer.sort(key = lambda x : x[col_info[sort_by]])
-    return answer
+    result.sort(key = lambda x : x[col_info[sort_by]])
+    return result

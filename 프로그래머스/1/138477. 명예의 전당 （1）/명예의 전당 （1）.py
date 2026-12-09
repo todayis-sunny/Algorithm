@@ -1,12 +1,12 @@
 def solution(k, score):
     result = []
-    arr = []
+    info = []
     for i in score:
         if len(result) < k:
-            arr.append(i)
+            info.append(i)
         else:
-            if min(arr)<i:
-                arr.remove(min(arr))
-                arr.append(i)
-        result.append(min(arr))
+            if min(info) < i:
+                info.remove(min(info))
+                info.append(i)
+        result.append(min(info))
     return result

@@ -23,7 +23,7 @@ def insert110s(s, cnt):
     length = len(s)
     
     for i in range(length - 1, -1, -1):
-        if s[i] == '0':
+        if s[i] == "0":
             return s[:i + 1] + "110" * cnt + s[i + 1:]
         
     return "110" * cnt + s

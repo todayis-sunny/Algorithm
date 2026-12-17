@@ -11,6 +11,6 @@ def solution(orders, course):
         counter = Counter(temp)
         if len(counter) != 0 and max(counter.values()) != 1:
             print(counter.most_common())
-            result += ["".join(f) for f in counter if counter[f] == max(counter.values())]
+            result += [''.join(f) for f in counter if counter[f] == max(counter.values())]
     
     return sorted(result)
